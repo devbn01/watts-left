@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f3f4f6">
+    <title>Watt’s Left</title>
+    <meta name="description" content="An unofficial companion for your USMS meters: prepaid electricity and water balances, usage and top-up planning.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+    <!-- Visit counts (Zoho PageSense); a file rather than inline, so the content security policy needs no inline scripts. -->
+    <script src="/pagesense.js" defer></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Netlify Forms reads this when the site deploys, so the feedback dialog has a form to send to. It's never shown. -->
+    <form name="feedback" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="kind"><textarea name="message"></textarea><input name="email" type="email"><input name="bot-field">
+    </form>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

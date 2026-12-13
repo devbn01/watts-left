@@ -1,0 +1,10 @@
+node_modules
+dist
+.netlify
+.env
+*.local
+deno.lock
+
+.DS_Store
+# Design reference with real sample addresses and meter numbers; kept out of the repository.
+design_handoff_utility_lens_porcelain/
